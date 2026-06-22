@@ -1,0 +1,109 @@
+.home-page {
+  padding-bottom: 48rpx;
+}
+
+.hero {
+  min-height: 420rpx;
+  box-sizing: border-box;
+  padding: 54rpx 36rpx;
+  border-radius: 8rpx;
+  color: #ffffff;
+  background:
+    linear-gradient(135deg, rgba(17, 17, 17, 0.94), rgba(41, 37, 31, 0.82)),
+    linear-gradient(45deg, #111111, #6b5f4c);
+}
+
+.brand-cn {
+  font-size: 52rpx;
+  line-height: 1.16;
+  font-weight: 800;
+}
+
+.brand-en {
+  margin-top: 14rpx;
+  font-size: 30rpx;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.hero-line {
+  width: 96rpx;
+  height: 6rpx;
+  margin: 54rpx 0 24rpx;
+  background: #d9b46f;
+}
+
+.hero-copy {
+  max-width: 560rpx;
+  font-size: 28rpx;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18rpx;
+  margin-top: 24rpx;
+}
+
+.quick-card {
+  display: block;
+  box-sizing: border-box;
+  padding: 28rpx;
+  border-radius: 8rpx;
+  background: #fffaf2;
+  border: 1rpx solid rgba(32, 32, 32, 0.08);
+}
+
+.quick-title {
+  font-size: 32rpx;
+  font-weight: 800;
+}
+
+.quick-desc {
+  margin-top: 10rpx;
+  color: #746f67;
+  font-size: 26rpx;
+  line-height: 1.5;
+}
+
+.empty {
+  padding: 34rpx;
+}
+
+.empty-title {
+  margin-bottom: 8rpx;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.recent-list {
+  display: grid;
+  gap: 18rpx;
+}
+
+.recent-card {
+  overflow: hidden;
+}
+
+.recent-image {
+  width: 100%;
+  height: 260rpx;
+  display: block;
+}
+
+.recent-info {
+  padding: 24rpx;
+}
+
+.recent-subject {
+  color: #9b6a24;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+
+.recent-desc {
+  margin-top: 8rpx;
+  font-size: 28rpx;
+  line-height: 1.5;
+}

@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/subjects/subjects",
+    "pages/works/works",
+    "pages/gear/gear"
+  ],
+  "window": {
+    "navigationBarTitleText": "\u5361\u6839\u7684\u6444\u5f71\u4e16\u754c",
+    "navigationBarBackgroundColor": "#111111",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f5f1ea",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

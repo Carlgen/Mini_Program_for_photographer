@@ -1,0 +1,16 @@
+<view class="page">
+  <view class="header">
+    <view class="title">拍摄器械</view>
+    <view class="subtitle">按拍摄准备的思路管理常用器械类别。</view>
+  </view>
+
+  <view class="gear-list">
+    <view class="gear-card card" wx:for="{{gearGroups}}" wx:key="name">
+      <view class="gear-index">{{index + 1}}</view>
+      <view class="gear-content">
+        <view class="gear-name">{{item.name}}</view>
+        <view class="gear-desc">{{item.desc}}</view>
+      </view>
+    </view>
+  </view>
+</view>

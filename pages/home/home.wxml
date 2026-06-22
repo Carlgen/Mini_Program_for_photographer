@@ -1,0 +1,38 @@
+<view class="page home-page">
+  <view class="hero">
+    <view class="brand-cn">卡根的摄影世界</view>
+    <view class="brand-en">Carlgen's Photography World</view>
+    <view class="hero-line"></view>
+    <view class="hero-copy">把题材、作品和器械放在同一个清晰的摄影工作台里。</view>
+  </view>
+
+  <view class="quick-grid">
+    <navigator class="quick-card" url="/pages/subjects/subjects">
+      <view class="quick-title">摄影题材</view>
+      <view class="quick-desc">美食、静物、星空、人物、打鸟、风光</view>
+    </navigator>
+    <navigator class="quick-card" url="/pages/works/works">
+      <view class="quick-title">摄影作品</view>
+      <view class="quick-desc">选择题材，添加照片和描述</view>
+    </navigator>
+    <navigator class="quick-card" url="/pages/gear/gear">
+      <view class="quick-title">拍摄器械</view>
+      <view class="quick-desc">相机、镜头、三脚架、补光、载具</view>
+    </navigator>
+  </view>
+
+  <view class="section-title">最近作品</view>
+  <view wx:if="{{recentWorks.length === 0}}" class="empty card">
+    <view class="empty-title">还没有发布作品</view>
+    <view class="muted">去摄影作品页添加第一张照片。</view>
+  </view>
+  <view wx:else class="recent-list">
+    <view class="recent-card card" wx:for="{{recentWorks}}" wx:key="id">
+      <image wx:if="{{item.photo}}" class="recent-image" mode="aspectFill" src="{{item.photo}}"></image>
+      <view class="recent-info">
+        <view class="recent-subject">{{item.subject}}</view>
+        <view class="recent-desc">{{item.description}}</view>
+      </view>
+    </view>
+  </view>
+</view>

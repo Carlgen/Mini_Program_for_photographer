@@ -1,0 +1,14 @@
+<view class="page">
+  <view class="header">
+    <view class="title">摄影题材</view>
+    <view class="subtitle">从拍摄对象开始整理作品，发布照片时也会选择这里的题材。</view>
+  </view>
+
+  <view class="grid">
+    <view class="subject-card card" wx:for="{{subjects}}" wx:key="name">
+      <view class="subject-name">{{item.name}}</view>
+      <view class="subject-en">{{item.en}}</view>
+      <view class="subject-desc">{{item.desc}}</view>
+    </view>
+  </view>
+</view>

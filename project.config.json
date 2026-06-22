@@ -1,0 +1,15 @@
+{
+  "description": "\u5361\u6839\u7684\u6444\u5f71\u4e16\u754c",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "compileType": "miniprogram",
+  "libVersion": "latest",
+  "appid": "touristappid",
+  "projectname": "kagan-photography-world",
+  "condition": {}
+}
